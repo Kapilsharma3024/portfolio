@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Kapil Sharma — Senior Full Stack Developer</title>
+<title>Kapil Dev Sharma — Full Stack Engineer · Node.js · PHP / Laravel · React</title>
+<meta name="description" content="Kapil Dev Sharma — Full Stack Engineer building production systems in Node.js / Express and PHP / Laravel on AWS: multi-tenant SaaS, RBAC, WebSockets, payment webhooks and LLM / RAG chatbots."/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Clash+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -84,7 +84,7 @@ nav.scrolled{background:rgba(5,8,16,0.95);box-shadow:0 4px 40px rgba(0,0,0,.6);}
   background:linear-gradient(135deg,var(--c-orange),var(--c-teal));
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
 }
-.nav-links{display:flex;gap:2.2rem;list-style:none;}
+.nav-links{display:flex;gap:2rem;list-style:none;}
 .nav-links a{
   font-size:.88rem;font-weight:500;color:var(--c-muted);
   text-decoration:none;letter-spacing:.5px;transition:color .3s;
@@ -110,12 +110,12 @@ nav.scrolled{background:rgba(5,8,16,0.95);box-shadow:0 4px 40px rgba(0,0,0,.6);}
 .mobile-menu{
   position:fixed;inset:0;z-index:99;
   background:rgba(5,8,16,.98);backdrop-filter:blur(30px);
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6rem;
   opacity:0;visibility:hidden;transition:all .4s;
 }
 .mobile-menu.open{opacity:1;visibility:visible;}
 .mobile-menu a{
-  font-family:var(--font-display);font-size:clamp(2.5rem,8vw,4rem);
+  font-family:var(--font-display);font-size:clamp(2.2rem,7vw,3.6rem);
   letter-spacing:4px;color:var(--c-text);text-decoration:none;
   transition:color .3s;
 }
@@ -150,7 +150,7 @@ nav.scrolled{background:rgba(5,8,16,0.95);box-shadow:0 4px 40px rgba(0,0,0,.6);}
 @keyframes slideUp{to{transform:translateY(0);}}
 
 .hero-desc{
-  color:var(--c-muted2);font-size:1.05rem;max-width:520px;margin-bottom:3rem;
+  color:var(--c-muted2);font-size:1.05rem;max-width:560px;margin-bottom:3rem;
   animation:fadeIn 1s ease .6s both;
 }
 .hero-desc strong{color:var(--c-orange);}
@@ -255,7 +255,49 @@ nav.scrolled{background:rgba(5,8,16,0.95);box-shadow:0 4px 40px rgba(0,0,0,.6);}
   font-size:clamp(2.8rem,5vw,5rem);
   letter-spacing:1px;margin-bottom:1rem;line-height:1;
 }
-.s-desc{color:var(--c-muted2);font-size:1rem;max-width:580px;margin-bottom:4.5rem;}
+.s-desc{color:var(--c-muted2);font-size:1rem;max-width:640px;margin-bottom:4.5rem;}
+
+/* ─── ABOUT / FOCUS STRIP ─── */
+.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem;align-items:start;}
+.about-text p{color:var(--c-muted2);font-size:1rem;margin-bottom:1.2rem;}
+.about-text p strong{color:var(--c-text);font-weight:600;}
+.focus-chips{display:flex;flex-wrap:wrap;gap:8px;}
+.focus-chip{
+  padding:8px 14px;border-radius:99px;font-size:.8rem;font-weight:500;
+  background:rgba(255,107,43,.06);border:1px solid rgba(255,107,43,.2);color:var(--c-muted2);
+  transition:all .3s;
+}
+.focus-chip:hover{color:var(--c-text);border-color:var(--c-orange);transform:translateY(-2px);}
+.work-pref{
+  margin-top:2rem;display:flex;flex-wrap:wrap;gap:1.2rem;
+  font-size:.85rem;color:var(--c-muted2);
+}
+.work-pref span{display:inline-flex;align-items:center;gap:8px;}
+.work-pref i{color:var(--c-teal);}
+
+/* ─── SOLUTION FLOWS ─── */
+.flows-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:1.6rem;}
+.flow-card{
+  background:var(--c-surface);border:1px solid var(--c-border);
+  border-radius:20px;padding:2rem;position:relative;overflow:hidden;
+  backdrop-filter:blur(16px);transition:all .4s ease;
+}
+.flow-card:hover{border-color:rgba(0,229,192,.3);transform:translateY(-6px);box-shadow:0 24px 60px rgba(0,0,0,.45);}
+.flow-top{display:flex;align-items:center;gap:12px;margin-bottom:1rem;}
+.flow-icon{
+  width:42px;height:42px;border-radius:12px;flex-shrink:0;
+  background:rgba(0,229,192,.08);border:1px solid rgba(0,229,192,.25);
+  display:flex;align-items:center;justify-content:center;color:var(--c-teal);
+}
+.flow-name{font-family:var(--font-display);font-size:1.35rem;letter-spacing:1px;}
+.flow-desc{color:var(--c-muted2);font-size:.9rem;margin-bottom:1.2rem;}
+.flow-steps{display:flex;flex-wrap:wrap;align-items:center;gap:6px;}
+.flow-step{
+  font-size:.72rem;font-weight:600;letter-spacing:.4px;
+  padding:4px 10px;border-radius:6px;
+  background:var(--c-surface2);border:1px solid var(--c-border);color:var(--c-muted2);
+}
+.flow-arrow{color:var(--c-teal);font-size:.65rem;}
 
 /* ─── EXPERIENCE TIMELINE ─── */
 .timeline{position:relative;padding-left:3.5rem;}
@@ -311,7 +353,7 @@ nav.scrolled{background:rgba(5,8,16,0.95);box-shadow:0 4px 40px rgba(0,0,0,.6);}
 .tag:hover{border-color:var(--c-border2);color:var(--c-orange);}
 
 /* ─── SKILLS ─── */
-.skill-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2.5rem;}
+.skill-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;}
 .skill-group{
   background:var(--c-surface);border:1px solid var(--c-border);
   border-radius:20px;padding:2rem;
@@ -347,9 +389,10 @@ nav.scrolled{background:rgba(5,8,16,0.95);box-shadow:0 4px 40px rgba(0,0,0,.6);}
   border-radius:20px;padding:2.2rem;
   backdrop-filter:blur(16px);
   transition:all .4s ease;position:relative;overflow:hidden;
+  display:flex;flex-direction:column;
 }
 .proj-card::after{
-  content:'';position:absolute;inset:0;
+  content:'';position:absolute;inset:0;pointer-events:none;
   background:radial-gradient(circle at top left,rgba(255,107,43,.06),transparent 60%);
   opacity:0;transition:opacity .4s;
 }
@@ -359,15 +402,17 @@ nav.scrolled{background:rgba(5,8,16,0.95);box-shadow:0 4px 40px rgba(0,0,0,.6);}
   font-family:var(--font-display);font-size:5rem;letter-spacing:2px;
   color:rgba(255,107,43,.08);line-height:1;margin-bottom:.8rem;
 }
-.proj-name{font-family:var(--font-display);font-size:1.4rem;letter-spacing:1px;margin-bottom:.7rem;}
+.proj-name{font-family:var(--font-display);font-size:1.4rem;letter-spacing:1px;margin-bottom:.2rem;}
+.proj-client{font-size:.78rem;color:var(--c-orange);font-weight:600;letter-spacing:.6px;text-transform:uppercase;margin-bottom:.8rem;}
 .proj-desc{color:var(--c-muted2);font-size:.9rem;margin-bottom:1.3rem;}
 .proj-feats{list-style:none;margin-bottom:1.5rem;display:flex;flex-direction:column;gap:.45rem;}
 .proj-feats li{font-size:.85rem;color:var(--c-muted2);display:flex;gap:8px;}
 .proj-feats li::before{content:'◆';color:var(--c-orange);font-size:.55rem;margin-top:5px;flex-shrink:0;}
+.proj-links{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:auto;padding-top:1.3rem;}
 .proj-link{
   display:inline-flex;align-items:center;gap:6px;
   color:var(--c-orange);font-size:.85rem;font-weight:600;
-  text-decoration:none;transition:gap .25s;
+  text-decoration:none;transition:gap .25s;position:relative;z-index:1;
 }
 .proj-link:hover{gap:12px;}
 
@@ -375,7 +420,7 @@ nav.scrolled{background:rgba(5,8,16,0.95);box-shadow:0 4px 40px rgba(0,0,0,.6);}
 .edu-card{
   background:var(--c-surface);border:1px solid var(--c-border);
   border-radius:20px;padding:2.5rem;
-  display:flex;align-items:center;gap:2rem;max-width:640px;
+  display:flex;align-items:center;gap:2rem;max-width:680px;
   transition:all .4s;backdrop-filter:blur(16px);
 }
 .edu-card:hover{border-color:var(--c-border2);transform:translateY(-5px);}
@@ -422,14 +467,8 @@ nav.scrolled{background:rgba(5,8,16,0.95);box-shadow:0 4px 40px rgba(0,0,0,.6);}
   backdrop-filter:blur(16px);position:relative;overflow:hidden;
 }
 .contact-cta::before{
-  content:'';
-  position:absolute;
-  inset:0;
-  background:radial-gradient(
-      ellipse at 50% 0%,
-      rgba(255,107,43,.08),
-      transparent 60%
-  );
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 50% 0%,rgba(255,107,43,.08),transparent 60%);
   pointer-events:none;
 }
 .cta-big{font-family:var(--font-display);font-size:clamp(2rem,4vw,3.5rem);letter-spacing:2px;margin-bottom:1rem;position:relative;}
@@ -445,8 +484,6 @@ footer span{color:var(--c-orange);}
 /* ─── REVEAL ─── */
 .reveal{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s ease;}
 .reveal.up{opacity:1;transform:translateY(0);}
-.reveal-left{opacity:0;transform:translateX(-40px);transition:opacity .8s ease,transform .8s ease;}
-.reveal-left.up{opacity:1;transform:translateX(0);}
 .delay-1{transition-delay:.1s;}
 .delay-2{transition-delay:.2s;}
 .delay-3{transition-delay:.3s;}
@@ -458,18 +495,10 @@ footer span{color:var(--c-orange);}
   transform:translate(-50%,-50%);
 }
 .cursor-dot{width:8px;height:8px;background:var(--c-orange);}
-/* .cursor-ring{
+.cursor-ring{
   width:34px;height:34px;
   border:1.5px solid rgba(255,107,43,.5);
-  transition:all .15s ease;
-} */
-
-.cursor-ring{
-  width:34px;
-  height:34px;
-  border:1.5px solid rgba(255,107,43,.5);
-  transition:transform .15s ease,
-             border-color .15s ease;
+  transition:transform .15s ease,border-color .15s ease;
 }
 
 /* ─── FLOATING PARTICLES ─── */
@@ -485,22 +514,23 @@ footer span{color:var(--c-orange);}
 }
 
 /* ─── RESPONSIVE ─── */
+@media(max-width:1180px){
+  .nav-links{gap:1.4rem;}
+}
 @media(max-width:1024px){
   .hero-inner{grid-template-columns:1fr;gap:3rem;}
   .card-3d-wrap{max-width:420px;}
-  .contact-grid{grid-template-columns:1fr;}
-}
-@media(max-width:768px){
+  .contact-grid,.about-grid{grid-template-columns:1fr;}
   .nav-links,.nav-cta{display:none;}
   .menu-btn{display:block;}
-  .hero-inner{grid-template-columns:1fr;}
+}
+@media(max-width:768px){
   .card-3d-wrap{display:none;}
   .hero-stats{gap:1.8rem;}
   .section{padding:80px 5%;}
   .timeline{padding-left:2.5rem;}
   .exp-card{padding:1.5rem;}
-  .skill-groups{grid-template-columns:1fr;}
-  .projects-grid{grid-template-columns:1fr;}
+  .skill-groups,.projects-grid,.flows-grid{grid-template-columns:1fr;}
   .edu-card{flex-direction:column;text-align:center;}
   .cursor-dot,.cursor-ring{display:none;}
 }
@@ -509,6 +539,7 @@ footer span{color:var(--c-orange);}
   .s-title{font-size:clamp(2.2rem,10vw,3.5rem);}
   .hero-stats{flex-wrap:wrap;gap:1.5rem;}
   .btn{padding:.8rem 1.5rem;font-size:.88rem;}
+  .flow-card,.proj-card{padding:1.6rem;}
 }
 </style>
 </head>
@@ -529,8 +560,10 @@ footer span{color:var(--c-orange);}
 
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
-  <button class="mobile-close" id="mobileClose"><i class="fas fa-times"></i></button>
+  <button class="mobile-close" id="mobileClose" aria-label="Close menu"><i class="fas fa-times"></i></button>
   <a href="#home" onclick="closeMobile()">HOME</a>
+  <a href="#about" onclick="closeMobile()">ABOUT</a>
+  <a href="#flows" onclick="closeMobile()">SOLUTION DESIGN</a>
   <a href="#experience" onclick="closeMobile()">EXPERIENCE</a>
   <a href="#skills" onclick="closeMobile()">SKILLS</a>
   <a href="#projects" onclick="closeMobile()">PROJECTS</a>
@@ -543,13 +576,15 @@ footer span{color:var(--c-orange);}
     <div class="logo">Kapil Sharma</div>
     <ul class="nav-links">
       <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#flows">Solution Design</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <a href="mailto:kapil302424@gmail.com?subject=Job%20Opportunity&body=Hello%20Kapil," class="nav-cta"><i class="fas fa-paper-plane"></i> Hire Me</a>
-        <button class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu"><i class="fas fa-bars"></i></button>
   </div>
 </nav>
 
@@ -557,27 +592,23 @@ footer span{color:var(--c-orange);}
 <section id="home">
   <div class="hero-inner">
     <div>
-      <div class="hero-eyebrow"><span class="eyebrow-dot"></span> Available for Opportunities</div>
+      <div class="hero-eyebrow"><span class="eyebrow-dot"></span> Open to Hybrid · Remote · Relocation</div>
       <h1 class="hero-title">
         <div class="line-outer"><span class="line-inner d1">KAPIL</span></div>
         <div class="line-outer"><span class="line-inner d2">SHARMA</span></div>
       </h1>
       <p class="hero-desc">
-        <strong>Senior Full Stack Developer</strong> with 4+ years building production applications with PHP / Laravel and Node.js / Express.js, with React.js and Vue.js. Strong in REST APIs, multi-tenant SaaS, payment integrations, MySQL-backed systems, AWS deployment, and AI-powered solutions.
+        <strong>Full Stack Engineer — Node.js · PHP / Laravel · React.</strong> Building and supporting production systems since February 2023 across multi-tenant SaaS, EdTech, pharmaceutical operations, ERP, CRM, HRMS and a government examination portal — on AWS, with REST APIs, RBAC, WebSockets, payment webhooks and LLM / RAG chatbots.
       </p>
       <div class="hero-stats">
-        <div><div class="stat-num">4+</div><div class="stat-label">Years Experience</div></div>
-        <div><div class="stat-num">18+</div><div class="stat-label">Projects Delivered</div></div>
-        <div><div class="stat-num">4</div><div class="stat-label">Companies</div></div>
+        <div><div class="stat-num">3+</div><div class="stat-label">Years in Production</div></div>
+        <div><div class="stat-num">14+</div><div class="stat-label">Live SaaS Apps Supported</div></div>
+        <div><div class="stat-num">10K+</div><div class="stat-label">Exam Applicants Served</div></div>
       </div>
       <div class="hero-cta">
         <a href="mailto:kapil302424@gmail.com?subject=Job%20Opportunity&body=Hello%20Kapil," class="btn btn-primary"><i class="fas fa-envelope"></i> Get in Touch</a>
-        <a href="https://linkedin.com/in/kapil-sharma-64150a1b3" target="_blank" class="btn btn-outline"><i class="fab fa-linkedin"></i> LinkedIn</a>
-        <a href="full stack developer.pdf"
-          target="_blank"
-          class="btn btn-outline">
-          <i class="fas fa-download"></i> Resume
-        </a>
+        <a href="https://linkedin.com/in/kapil-sharma-64150a1b3" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="Kapil_Sharma_Full_Stack_Engineer_CV.pdf" target="_blank" class="btn btn-outline"><i class="fas fa-download"></i> Resume</a>
       </div>
     </div>
     <div class="card-3d-wrap" id="c3w">
@@ -586,16 +617,17 @@ footer span{color:var(--c-orange);}
         <div class="avatar-wrap">
           <div class="avatar-ring"></div>
           <div class="avatar-inner">
-            <img src="profile.jpeg" alt="Kapil Sharma" onerror="this.style.display='none';document.getElementById('av-init').style.display='flex';">
+            <img src="profile.jpeg" alt="Kapil Dev Sharma" onerror="this.style.display='none';document.getElementById('av-init').style.display='flex';">
             <div class="avatar-initials" id="av-init" style="display:none;">KS</div>
           </div>
         </div>
-        <div class="p-name">KAPIL SHARMA</div>
-        <div class="p-title">Senior Full Stack Developer | Laravel | AWS</div>
+        <div class="p-name">KAPIL DEV SHARMA</div>
+        <div class="p-title">Full Stack Engineer | Node.js · Laravel · React</div>
         <div class="p-meta">
           <div class="p-meta-row"><i class="fas fa-map-marker-alt"></i> Delhi, India</div>
+          <div class="p-meta-row"><i class="fas fa-plane"></i> Hybrid, remote &amp; relocation</div>
           <div class="p-meta-row"><i class="fas fa-envelope"></i> kapil302424@gmail.com</div>
-          <div class="p-meta-row"><i class="fas fa-phone"></i> +91-9897677434</div>
+          <div class="p-meta-row"><i class="fas fa-phone"></i> +91 9897 677434</div>
           <div class="p-meta-row"><i class="fas fa-graduation-cap"></i> MCA – AKTU</div>
         </div>
         <div class="avail-badge"><span class="avail-dot"></span> Open to Work</div>
@@ -608,14 +640,113 @@ footer span{color:var(--c-orange);}
   </div>
 </section>
 
+<!-- ABOUT -->
+<section class="section section-alt" id="about">
+  <div class="section-inner">
+    <div class="s-label">About</div>
+    <h2 class="s-title reveal">BUSINESS FLOW FIRST</h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I start from the business flow — <strong>who can act, which data moves, and what must be approved</strong> — then implement it in <strong>Node.js / Express</strong> or <strong>PHP / Laravel</strong> on <strong>AWS</strong>.</p>
+        <p>The work covers REST APIs, database-driven access control, real-time updates, payment gateways and webhooks, email, SMS and WhatsApp messaging, LLM and RAG chatbots, and deployment.</p>
+        <p>Strongest match for <strong>Node.js backend roles</strong>, with PHP / Laravel as a stack I already run in production.</p>
+        <div class="work-pref">
+          <span><i class="fas fa-location-dot"></i> Delhi, India</span>
+          <span><i class="fas fa-house-laptop"></i> Hybrid / Remote</span>
+          <span><i class="fas fa-plane-departure"></i> Open to relocation</span>
+        </div>
+      </div>
+      <div class="focus-chips reveal delay-2">
+        <span class="focus-chip">Solution design</span>
+        <span class="focus-chip">Application flows</span>
+        <span class="focus-chip">REST APIs</span>
+        <span class="focus-chip">Multi-tenant SaaS</span>
+        <span class="focus-chip">RBAC</span>
+        <span class="focus-chip">WebSockets</span>
+        <span class="focus-chip">Payment gateways</span>
+        <span class="focus-chip">Webhooks</span>
+        <span class="focus-chip">AWS</span>
+        <span class="focus-chip">Deployment</span>
+        <span class="focus-chip">Gen AI / RAG chatbots</span>
+        <span class="focus-chip">AI automation</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION FLOWS -->
+<section class="section" id="flows">
+  <div class="section-inner">
+    <div class="s-label">Solution Design</div>
+    <h2 class="s-title reveal">APPLICATION FLOWS</h2>
+    <p class="s-desc reveal">Five flows from the roles below — each one open to a system-design discussion.</p>
+    <div class="flows-grid">
+
+      <div class="flow-card reveal delay-1">
+        <div class="flow-top"><div class="flow-icon"><i class="fas fa-building-shield"></i></div><div class="flow-name">Tenant Request Path</div></div>
+        <p class="flow-desc">Middleware resolves the tenant, then JWT, OAuth 2.0 or Auth0 SSO and a role check decide whether the call proceeds. Data stays scoped to that tenant; SMS is the second factor where the product requires it.</p>
+        <div class="flow-steps">
+          <span class="flow-step">Resolve tenant</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">JWT / OAuth / SSO</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">Role check</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">Scoped data</span>
+        </div>
+      </div>
+
+      <div class="flow-card reveal delay-2">
+        <div class="flow-top"><div class="flow-icon"><i class="fas fa-user-gear"></i></div><div class="flow-name">Dynamic Authorization</div></div>
+        <p class="flow-desc">A super-admin screen manages modules, features and access by role, department and user. Rules live in the database, so an administrator can change who can do what without a code release.</p>
+        <div class="flow-steps">
+          <span class="flow-step">Module</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">Feature</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">Role · Dept · User</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">DB rules</span>
+        </div>
+      </div>
+
+      <div class="flow-card reveal delay-3">
+        <div class="flow-top"><div class="flow-icon"><i class="fas fa-list-check"></i></div><div class="flow-name">Product Approval Chain</div></div>
+        <p class="flow-desc">A product record — brand, sub-brand, form, pack, price and UOM — stays inactive until each level in the chain approves it. Status changes are pushed to the screen over WebSockets.</p>
+        <div class="flow-steps">
+          <span class="flow-step">Capture</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">Multi-level approval</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">WebSocket status</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">Live</span>
+        </div>
+      </div>
+
+      <div class="flow-card reveal delay-1">
+        <div class="flow-top"><div class="flow-icon"><i class="fas fa-credit-card"></i></div><div class="flow-name">Payment Webhooks</div></div>
+        <p class="flow-desc">Events from subscription and payment providers are signature-checked, stored once and applied to the subscription or order. A failed event is retried or parked so it is not dropped.</p>
+        <div class="flow-steps">
+          <span class="flow-step">Verify signature</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">Store once</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">Apply</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">Retry / park</span>
+        </div>
+      </div>
+
+      <div class="flow-card reveal delay-2">
+        <div class="flow-top"><div class="flow-icon"><i class="fas fa-bolt"></i></div><div class="flow-name">Real-Time Updates</div></div>
+        <p class="flow-desc">Chat, HR and product screens subscribe on a WebSocket channel. Writes still go through the HTTP API, and the database remains the source of truth.</p>
+        <div class="flow-steps">
+          <span class="flow-step">HTTP write</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">Database</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">WebSocket push</span><i class="fas fa-chevron-right flow-arrow"></i>
+          <span class="flow-step">Screen</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <!-- EXPERIENCE -->
 <section class="section section-alt" id="experience">
   <div class="section-inner">
     <div class="s-label">Experience</div>
     <h2 class="s-title reveal">WORK HISTORY</h2>
-    <p class="s-desc reveal">
-4+ years of professional experience building production applications across SaaS, ERP, CRM, LMS, HRMS, government portals, and pharma systems using Laravel, Node.js, React.js, MySQL, AWS, Redis, and modern DevOps practices.
-</p>
+    <p class="s-desc reveal">Production engineering since February 2023 across pharmaceutical operations, multi-tenant EdTech SaaS, ERP, CRM, LMS, HRM and government portals.</p>
     <div class="timeline">
 
       <!-- Wings -->
@@ -625,24 +756,24 @@ footer span{color:var(--c-orange);}
           <div class="exp-head">
             <div>
               <div class="exp-company">Wings Pharmaceuticals</div>
-              <div class="exp-role">Senior Full Stack Developer</div>
+              <div class="exp-role">Sr. Laravel Developer</div>
             </div>
-            <div class="exp-period"><i class="fas fa-circle live-dot"></i> May 2026 – Present . Delhi</div>
+            <div class="exp-period"><i class="fas fa-circle live-dot"></i> May 2026 – Present · Delhi</div>
           </div>
-          <p class="exp-desc">Full-stack development, production support, and AWS infrastructure for pharmaceutical systems and internal business platforms.</p>
+          <p class="exp-desc">Laravel and CodeIgniter production work on Udaan, plus Node.js and React platforms built in the same role.</p>
           <ul class="exp-list">
-            <li>Designed AWS hosting using EC2 Auto Scaling, ALB, S3, RDS and CloudWatch; managed Linux / Nginx and GitHub Actions CI/CD</li>
-            <li>Maintained and enhanced the Udaan application using PHP, Laravel, CodeIgniter and MySQL, including production fixes, new modules and real-time chat</li>
-            <li>Delivered Distributor Management, Lead & PO Management and Gate Entry platforms using React.js, Node.js / Express, JWT, MongoDB and MySQL via Prisma</li>
-            <li>Hardened production APIs with HTTPS, WAF rules, RBAC and MSG91 SMS OTP authentication</li>
-            <li>Optimized SQL on 10M+ row tables, improving performance on high-traffic endpoints</li>
-            <li>Implemented and maintained production deployment and CI/CD workflows</li>
-            <li></li>
+            <li>Maintain and extend Udaan (PHP, Laravel, CodeIgniter, MySQL): production defects, fixes, new modules and WebSocket chat inside the live application.</li>
+            <li>Designed a super-admin and dynamic permission model — module and feature access is resolved from role, department and user rules stored in the database, replacing hardcoded checks.</li>
+            <li>Built Distributor Management, Lead &amp; Purchase Order, and Gate Entry on React.js, Node.js, Express.js, JWT, Prisma, MongoDB and MySQL, each with its own API boundary.</li>
+            <li>Built the Product Information System from capture to activation: brand, sub-brand, form, packing, pricing and UOM pass a multi-level approval chain before going live, with WebSocket status on PIS and the HRMS.</li>
+            <li>Support the AWS runtime (EC2, Application Load Balancer, S3, RDS, CloudWatch) and GitHub Actions on Linux and Nginx; tune slow SQL and apply role checks and SMS / OTP on sensitive actions.</li>
+            <li>Built the distributor order-taking app with live status and alerts, and handle its deployment: EC2, IAM users, S3, domain and subdomain, SSL.</li>
           </ul>
           <div class="tags">
-            <span class="tag">Laravel</span><span class="tag">AWS EC2</span><span class="tag">AWS S3</span>
-            <span class="tag">AWS RDS</span><span class="tag">Linux</span><span class="tag">MySQL</span>
-            <span class="tag">Node.js</span><span class="tag">React.js</span><span class="tag">MongoDB</span><span class="tag">Prisma</span><span class="tag">CI/CD</span><span class="tag">Nginx</span>
+            <span class="tag">Laravel</span><span class="tag">CodeIgniter</span><span class="tag">MySQL</span>
+            <span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">React.js</span>
+            <span class="tag">Prisma</span><span class="tag">MongoDB</span><span class="tag">WebSockets</span>
+            <span class="tag">AWS</span><span class="tag">Nginx</span><span class="tag">GitHub Actions</span>
           </div>
         </div>
       </div>
@@ -654,23 +785,25 @@ footer span{color:var(--c-orange);}
           <div class="exp-head">
             <div>
               <div class="exp-company">Learnfly — GETYN SaaS</div>
-              <div class="exp-role">Full Stack Developer (Laravel & Node.js)</div>
+              <div class="exp-role">Laravel Developer</div>
             </div>
-            <div class="exp-period"><i class="fas fa-calendar-alt"></i> May 2025 - Apr 2026 · Delhi</div>
+            <div class="exp-period"><i class="fas fa-calendar-alt"></i> May 2025 – Apr 2026 · Delhi</div>
           </div>
-          <p class="exp-desc">Owned feature delivery and production support across 14+ live applications in the <a href="https://www.getyn.com/" target="_blank" style="color:var(--c-orange);">GETYN</a> multi-tenant SaaS ecosystem.</p>
+          <p class="exp-desc">Laravel features across the <a href="https://www.getyn.com/" target="_blank" rel="noopener" style="color:var(--c-orange);">GETYN</a> multi-tenant SaaS suite, plus Express.js services for events, webhooks and notifications.</p>
           <ul class="exp-list">
-            <li>Implemented tenant-aware middleware, per-tenant RBAC with Spatie, Gates and Policies</li>
-            <li>Implemented JWT / OAuth2 authentication, Auth0 / SSO and Twilio SMS 2FA</li>
-            <li>Integrated Rebilly, Recurly, Razorpay and XPay with webhook handling for subscriptions and one-time billing</li>
-            <li>Built Express.js + MongoDB services for event logging, webhook processing and real-time notifications</li>
-            <li>Tuned Eloquent queries, eager loading and Redis caching for production performance</li>
-            <li>Shipped zero-downtime releases using GitHub Actions CI/CD</li>
-            <li>Owned feature delivery and production support across 14+ live applications</li>
+            <li>Delivered features and production support across 14+ live applications, with each tenant's data kept separate.</li>
+            <li>Implemented the tenant request path: tenant resolution, role permissions, JWT and OAuth 2.0, Auth0 SSO and Twilio SMS two-factor authentication.</li>
+            <li>Built Express.js and MongoDB services for event logging, webhook intake and real-time notifications, keeping callback volume off the main Laravel request path.</li>
+            <li>Integrated Rebilly, Recurly, Razorpay and XPay, including signature checks, one-time processing of each event and recovery when a callback fails.</li>
+            <li>Reduced repeated queries with Eloquent eager loading and Redis caching on hot reads, and supported CI/CD releases.</li>
+            <li>Built email, SMS and WhatsApp notifications and Elasticsearch search; deployed on Vercel, Railway and AWS.</li>
+            <li>Built the CRM AI assistant (LLM with RAG) and lead follow-up automation.</li>
           </ul>
           <div class="tags">
             <span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span>
-            <span class="tag">REST APIs</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">Redis</span><span class="tag">Razorpay</span><span class="tag">Recurly</span>
+            <span class="tag">Express.js</span><span class="tag">MongoDB</span><span class="tag">Redis</span>
+            <span class="tag">Elasticsearch</span><span class="tag">Auth0</span><span class="tag">Razorpay</span>
+            <span class="tag">Recurly</span><span class="tag">LLM / RAG</span>
           </div>
         </div>
       </div>
@@ -681,51 +814,24 @@ footer span{color:var(--c-orange);}
         <div class="exp-card">
           <div class="exp-head">
             <div>
-              <div class="exp-company">Multigraphics</div>
-              <div class="exp-role">Laravel Developer</div>
+              <div class="exp-company">Multigraphics Group</div>
+              <div class="exp-role">Full Stack Developer</div>
             </div>
             <div class="exp-period"><i class="fas fa-calendar-alt"></i> Feb 2023 – Apr 2025 · Delhi</div>
           </div>
-          <p class="exp-desc">Delivered 18+ web applications across ERP, CRM, LMS and government portals using Laravel, PHP and MySQL.</p>
+          <p class="exp-desc">Laravel, PHP and MySQL systems for business and government portals, with Node.js and Express APIs on selected modules.</p>
           <ul class="exp-list">
-            <li>Delivered 18+ web applications from requirements through production</li>
-            <li>Architected a Google Drive-style document platform with nested RBAC, versioning, AES-256 encryption and audit logging</li>
-            <li>Built a proximity-based exam-centre allocation engine for 10,000+ applicants</li>
-            <li>Shipped Aadhaar KYC and SMS / email APIs backed by Node.js / MongoDB services</li>
+            <li>Delivered applications for ERP, CRM, LMS, HRM and government portals, including REST APIs between the screens and MySQL.</li>
+            <li>Built Node.js and Express.js APIs where a module needed its own service, with an explicit contract from the screen to the database.</li>
+            <li>Built exam-centre allocation for 10,000+ applicants — the flow applied capacity and centre rules and reduced manual assignment by about 70%.</li>
+            <li>Reworked MySQL schema, indexes and queries on selected high-traffic endpoints, improving response time by about 40%.</li>
+            <li>Built a document platform with role-based access, version history, encryption and an audit log of views and changes.</li>
+            <li>Integrated Aadhaar KYC, SMS and email, wrote C# utilities for OMR scoring, and deployed sites on Hostinger and GoDaddy.</li>
           </ul>
           <div class="tags">
-            <span class="tag">Laravel</span><span class="tag">Core PHP</span><span class="tag">MySQL</span>
-            <span class="tag">Blade</span><span class="tag">AJAX</span><span class="tag">SMS API</span><span class="tag">KYC</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- KKM Infra Pvt Ltd -->
-      <div class="tl-item reveal">
-        <div class="tl-dot"></div>
-        <div class="exp-card">
-          <div class="exp-head">
-            <div>
-              <div class="exp-company">KKM Infra Pvt Ltd</div>
-              <div class="exp-role">.NET Developer</div>
-            </div>
-            <div class="exp-period"><i class="fas fa-calendar-alt"></i> Jan 2022 – Feb 2023 · Noida</div>
-          </div>
-          <p class="exp-desc">Developed contractor registration, project management, material requisition and work-order modules using .NET Core / C# / SQL Server</p>
-          <ul class="exp-list">
-            <li>Developed contractor registration, project management, material requisition and work-order modules</li>
-            <li>Built a WinForms desktop tool for construction quantity takeoff, cost estimation and requisition generation</li>
-            <li>Designed stored procedures and RBAC for project managers, engineers and admins</li>
-            <li>Worked with SQL Server database design, stored procedures and role-based access control</li>
-            <li>Fixed bugs and supported deployed applications through testing and maintenance</li>
-            <li>Built reports for project status, material consumption and contractor activities</li>
-           
-              <li>Participated in requirements, testing, deployment and UAT</li>
-          <li>Worked across the software development lifecycle, database management and web application development</li>
-          </ul>
-          
-          <div class="tags">
-            <span class="tag">.NET Core 6</span><span class="tag">C#</span><span class="tag">SQL Server</span><span class="tag">WinForms</span> 
+            <span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span>
+            <span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">REST APIs</span>
+            <span class="tag">Aadhaar KYC</span><span class="tag">C#</span>
           </div>
         </div>
       </div>
@@ -739,19 +845,22 @@ footer span{color:var(--c-orange);}
   <div class="section-inner">
     <div class="s-label">Skills</div>
     <h2 class="s-title reveal">TECHNICAL EXPERTISE</h2>
-    <p class="s-desc reveal">Full-spectrum capabilities from backend architecture to cloud infrastructure and AI integration.</p>
+    <p class="s-desc reveal">From API and data design to security, integrations, cloud delivery and Gen AI.</p>
     <div class="skill-groups">
 
       <div class="skill-group reveal delay-1">
-        <div class="sg-head"><div class="sg-icon"><i class="fas fa-server"></i></div><div class="sg-title">Backend</div></div>
+        <div class="sg-head"><div class="sg-icon"><i class="fas fa-server"></i></div><div class="sg-title">Languages &amp; Backend</div></div>
         <div class="pills">
-          <span class="pill"><i class="fab fa-laravel"></i> Laravel</span>
-          <span class="pill"><i class="fab fa-php"></i> PHP 8.x</span>
+          <span class="pill"><i class="fab fa-js"></i> JavaScript ES6+</span>
+          <span class="pill"><i class="fab fa-php"></i> PHP 8</span>
+          <span class="pill"><i class="fas fa-database"></i> SQL</span>
           <span class="pill"><i class="fab fa-node-js"></i> Node.js</span>
           <span class="pill"><i class="fas fa-code"></i> Express.js</span>
+          <span class="pill"><i class="fab fa-laravel"></i> Laravel</span>
+          <span class="pill"><i class="fas fa-fire"></i> CodeIgniter</span>
           <span class="pill"><i class="fas fa-plug"></i> REST APIs</span>
-          <span class="pill"><i class="fas fa-layer-group"></i> Multi-Tenant SaaS</span>
-          <span class="pill"><i class="fas fa-key"></i> JWT / OAuth2</span>
+          <span class="pill"><i class="fas fa-bolt"></i> WebSockets</span>
+          <span class="pill"><i class="fas fa-link"></i> Webhooks</span>
           <span class="pill"><i class="fas fa-code"></i> MVC / OOP</span>
         </div>
       </div>
@@ -760,70 +869,111 @@ footer span{color:var(--c-orange);}
         <div class="sg-head"><div class="sg-icon"><i class="fas fa-desktop"></i></div><div class="sg-title">Frontend</div></div>
         <div class="pills">
           <span class="pill"><i class="fab fa-react"></i> React.js</span>
-          <span class="pill"><i class="fab fa-vuejs"></i> Vue.js</span>
-          <span class="pill"><i class="fab fa-js"></i> JavaScript ES6+</span>
           <span class="pill"><i class="fab fa-html5"></i> HTML5</span>
           <span class="pill"><i class="fab fa-css3-alt"></i> CSS3</span>
-          <span class="pill"><i class="fab fa-bootstrap"></i> Bootstrap 5</span>
-          <span class="pill"><i class="fas fa-bolt"></i> AJAX</span>
+          <span class="pill"><i class="fab fa-bootstrap"></i> Bootstrap</span>
           <span class="pill"><i class="fas fa-layer-group"></i> Blade</span>
+          <span class="pill"><i class="fas fa-bolt"></i> AJAX</span>
         </div>
       </div>
 
       <div class="skill-group reveal delay-3">
-        <div class="sg-head"><div class="sg-icon"><i class="fab fa-aws"></i></div><div class="sg-title">Cloud & Infrastructure</div></div>
+        <div class="sg-head"><div class="sg-icon"><i class="fas fa-database"></i></div><div class="sg-title">Data</div></div>
         <div class="pills">
-          <span class="pill"><i class="fab fa-aws"></i> AWS EC2</span>
-          <span class="pill"><i class="fab fa-aws"></i> Auto Scaling</span>
-          <span class="pill"><i class="fab fa-aws"></i> ALB</span>
-          <span class="pill"><i class="fab fa-aws"></i> S3</span>
-          <span class="pill"><i class="fab fa-aws"></i> RDS</span>
-          <span class="pill"><i class="fab fa-aws"></i> CloudWatch</span>
-          <span class="pill"><i class="fas fa-server"></i> Linux / Ubuntu</span>
-          <span class="pill"><i class="fas fa-network-wired"></i> Nginx</span>
-          <span class="pill"><i class="fas fa-infinity"></i> GitHub Actions</span>
+          <span class="pill"><i class="fas fa-database"></i> MySQL</span>
+          <span class="pill"><i class="fas fa-database"></i> PostgreSQL</span>
+          <span class="pill"><i class="fas fa-leaf"></i> MongoDB</span>
+          <span class="pill"><i class="fas fa-memory"></i> Redis</span>
+          <span class="pill"><i class="fas fa-magnifying-glass"></i> Elasticsearch</span>
+          <span class="pill"><i class="fas fa-code"></i> Prisma ORM</span>
+          <span class="pill"><i class="fas fa-chart-line"></i> Query Optimization</span>
+          <span class="pill"><i class="fas fa-list-ol"></i> Indexing</span>
         </div>
       </div>
 
       <div class="skill-group reveal delay-1">
-        <div class="sg-head"><div class="sg-icon"><i class="fas fa-database"></i></div><div class="sg-title">Databases & Data</div></div>
+        <div class="sg-head"><div class="sg-icon"><i class="fas fa-shield-halved"></i></div><div class="sg-title">Security</div></div>
         <div class="pills">
-          <span class="pill"><i class="fas fa-database"></i> MySQL</span>
-          <span class="pill"><i class="fas fa-database"></i> PostgreSQL</span>
-          <span class="pill"><i class="fas fa-database"></i> MongoDB</span>
-          <span class="pill"><i class="fas fa-database"></i> Redis</span>
-          <span class="pill"><i class="fas fa-code"></i> Prisma ORM</span>
-          <span class="pill"><i class="fas fa-chart-line"></i> Query Optimization</span>
+          <span class="pill"><i class="fas fa-key"></i> JWT</span>
+          <span class="pill"><i class="fas fa-key"></i> OAuth 2.0</span>
+          <span class="pill"><i class="fas fa-user-lock"></i> Auth0 / SSO</span>
+          <span class="pill"><i class="fas fa-shield-alt"></i> RBAC</span>
+          <span class="pill"><i class="fab fa-laravel"></i> Laravel Sanctum</span>
+          <span class="pill"><i class="fab fa-laravel"></i> Laravel Passport</span>
+          <span class="pill"><i class="fas fa-sms"></i> SMS / OTP</span>
         </div>
       </div>
 
       <div class="skill-group reveal delay-2">
-        <div class="sg-head"><div class="sg-icon"><i class="fas fa-credit-card"></i></div><div class="sg-title">Auth, Payments & Integrations</div></div>
+        <div class="sg-head"><div class="sg-icon"><i class="fas fa-credit-card"></i></div><div class="sg-title">Integrations</div></div>
         <div class="pills">
-          <span class="pill"><i class="fas fa-shield-alt"></i> Spatie Permission / RBAC</span>
-          <span class="pill"><i class="fas fa-user-lock"></i> Auth0 / SSO</span>
-          <span class="pill"><i class="fas fa-sms"></i> Twilio / MSG91</span>
-          <span class="pill"><i class="fas fa-id-card"></i> Aadhaar KYC</span>
           <span class="pill"><i class="fas fa-credit-card"></i> Razorpay</span>
-          <span class="pill"><i class="fas fa-credit-card"></i> Recurly</span>
-          <span class="pill"><i class="fas fa-credit-card"></i> Rebilly</span>
-          <span class="pill"><i class="fas fa-link"></i> Webhooks / APIs</span>
+          <span class="pill"><i class="fab fa-paypal"></i> PayPal</span>
+          <span class="pill"><i class="fas fa-credit-card"></i> XPay</span>
+          <span class="pill"><i class="fas fa-receipt"></i> Recurly</span>
+          <span class="pill"><i class="fas fa-receipt"></i> Rebilly</span>
+          <span class="pill"><i class="fas fa-receipt"></i> Chargebee</span>
+          <span class="pill"><i class="fas fa-sms"></i> Twilio SMS</span>
+          <span class="pill"><i class="fab fa-whatsapp"></i> WhatsApp</span>
+          <span class="pill"><i class="fas fa-envelope"></i> Email Services</span>
+          <span class="pill"><i class="fas fa-id-card"></i> Aadhaar KYC</span>
         </div>
       </div>
 
       <div class="skill-group reveal delay-3">
-        <div class="sg-head"><div class="sg-icon"><i class="fas fa-robot"></i></div><div class="sg-title">AI & DevOps</div></div>
+        <div class="sg-head"><div class="sg-icon"><i class="fab fa-aws"></i></div><div class="sg-title">Cloud &amp; Delivery</div></div>
         <div class="pills">
-          <span class="pill"><i class="fas fa-robot"></i> OpenAI API</span>
-          <span class="pill"><i class="fas fa-brain"></i> Hugging Face API</span>
-          <span class="pill"><i class="fas fa-comment-dots"></i> AI Chatbots</span>
-          <span class="pill"><i class="fas fa-wand-magic-sparkles"></i> Prompt Engineering</span>
+          <span class="pill"><i class="fab fa-aws"></i> AWS EC2</span>
+          <span class="pill"><i class="fab fa-aws"></i> IAM Users &amp; Roles</span>
+          <span class="pill"><i class="fab fa-aws"></i> ALB</span>
+          <span class="pill"><i class="fab fa-aws"></i> S3</span>
+          <span class="pill"><i class="fab fa-aws"></i> RDS</span>
+          <span class="pill"><i class="fab fa-aws"></i> CloudWatch</span>
+          <span class="pill"><i class="fab fa-linux"></i> Linux</span>
+          <span class="pill"><i class="fas fa-network-wired"></i> Nginx</span>
           <span class="pill"><i class="fab fa-docker"></i> Docker</span>
           <span class="pill"><i class="fab fa-git-alt"></i> Git</span>
-          <span class="pill"><i class="fas fa-infinity"></i> CI/CD</span>
-          <span class="pill"><i class="fas fa-bug"></i> Production Debugging</span>
+          <span class="pill"><i class="fab fa-github"></i> GitHub Actions</span>
         </div>
       </div>
+
+      <div class="skill-group reveal delay-1">
+        <div class="sg-head"><div class="sg-icon"><i class="fas fa-globe"></i></div><div class="sg-title">Deployment &amp; Hosting</div></div>
+        <div class="pills">
+          <span class="pill"><i class="fas fa-caret-up"></i> Vercel</span>
+          <span class="pill"><i class="fas fa-train"></i> Railway</span>
+          <span class="pill"><i class="fab fa-aws"></i> AWS EC2</span>
+          <span class="pill"><i class="fas fa-server"></i> Hostinger</span>
+          <span class="pill"><i class="fas fa-server"></i> GoDaddy</span>
+          <span class="pill"><i class="fas fa-sitemap"></i> Domains &amp; Subdomains</span>
+          <span class="pill"><i class="fas fa-route"></i> DNS</span>
+          <span class="pill"><i class="fas fa-lock"></i> SSL</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal delay-2">
+        <div class="sg-head"><div class="sg-icon"><i class="fas fa-robot"></i></div><div class="sg-title">Gen AI &amp; Automation</div></div>
+        <div class="pills">
+          <span class="pill"><i class="fas fa-robot"></i> OpenAI API</span>
+          <span class="pill"><i class="fas fa-brain"></i> Hugging Face</span>
+          <span class="pill"><i class="fas fa-comment-dots"></i> RAG Chatbots</span>
+          <span class="pill"><i class="fas fa-vector-square"></i> Embeddings &amp; Vector Search</span>
+          <span class="pill"><i class="fas fa-wand-magic-sparkles"></i> Prompt Design</span>
+          <span class="pill"><i class="fas fa-gears"></i> AI Workflow Automation</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal delay-3">
+        <div class="sg-head"><div class="sg-icon"><i class="fas fa-toolbox"></i></div><div class="sg-title">Also Used</div></div>
+        <div class="pills">
+          <span class="pill"><i class="fab fa-vuejs"></i> Vue.js</span>
+          <span class="pill"><i class="fab fa-python"></i> Python</span>
+          <span class="pill"><i class="fas fa-bolt"></i> FastAPI</span>
+          <span class="pill"><i class="fas fa-cake-candles"></i> CakePHP</span>
+          <span class="pill"><i class="fas fa-desktop"></i> C# Desktop Utilities</span>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -832,101 +982,81 @@ footer span{color:var(--c-orange);}
 <section class="section section-alt" id="projects">
   <div class="section-inner">
     <div class="s-label">Projects</div>
-    <h2 class="s-title reveal">KEY PROJECTS</h2>
-    <p class="s-desc reveal">High-impact systems built for government bodies, enterprise clients, and SaaS platforms.</p>
+    <h2 class="s-title reveal">SELECTED PROJECTS</h2>
+    <p class="s-desc reveal">Systems built for an EdTech SaaS suite, a pharmaceutical company, a government university and a live HRMS demo.</p>
     <div class="projects-grid">
 
       <div class="proj-card reveal delay-1">
         <div class="proj-num">01</div>
-        <div class="proj-name">GETYN Multi-Product SaaS</div>
-        <div class="proj-desc">Multi-tenant Laravel SaaS ecosystem with tenant data isolation, subscription billing, REST APIs and React.js workspaces.</div>
+        <div class="proj-name">GETYN SaaS &amp; CRM</div>
+        <div class="proj-client">Learnfly</div>
+        <div class="proj-desc">EdTech multi-tenant suite with tenant isolation, SSO, payment gateways and multi-channel messaging. The CRM has an LLM and RAG assistant.</div>
         <ul class="proj-feats">
-          <li>Tenant-aware architecture and per-tenant RBAC</li>
-          <li>JWT / OAuth2, Auth0 SSO and Twilio 2FA</li>
-          <li>Rebilly, Recurly, Razorpay and XPay integrations</li>
-          <li>Redis caching and production optimization</li>
+          <li>Tenant isolation, REST APIs and React.js workspaces</li>
+          <li>Redis caching and Elasticsearch search</li>
+          <li>SSO plus Rebilly, Recurly, Razorpay and XPay billing</li>
+          <li>Email, SMS and WhatsApp; LLM + RAG CRM assistant</li>
         </ul>
-        <div class="tags" style="margin-bottom:1.5rem;">
-          <span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">React.js</span><span class="tag">Redis</span><span class="tag">Payments</span>
+        <div class="tags">
+          <span class="tag">Laravel</span><span class="tag">React.js</span><span class="tag">Redis</span><span class="tag">Elasticsearch</span><span class="tag">RAG</span>
         </div>
-        <a href="https://www.getyn.com/" target="_blank" class="proj-link">Visit Site <i class="fas fa-arrow-right"></i></a>
+        <div class="proj-links">
+          <a href="https://www.getyn.com/" target="_blank" rel="noopener" class="proj-link">getyn.com <i class="fas fa-arrow-right"></i></a>
+          <a href="https://crm.getyn.com/" target="_blank" rel="noopener" class="proj-link">crm.getyn.com <i class="fas fa-arrow-right"></i></a>
+        </div>
       </div>
 
       <div class="proj-card reveal delay-2">
         <div class="proj-num">02</div>
-        <div class="proj-name">Pharma Operations Suite</div>
-        <div class="proj-desc">Three internal platforms for distributor onboarding, sales pipeline / PO management and visitor, vehicle and staff entry.</div>
+        <div class="proj-name">Udaan, PIS &amp; Pharma Operations</div>
+        <div class="proj-client">Wings Pharmaceuticals</div>
+        <div class="proj-desc">Live Laravel and CodeIgniter app, plus Node.js distributor, purchase order and product approval platforms.</div>
         <ul class="proj-feats">
-          <li>React.js dashboards and Node.js / Express APIs</li>
-          <li>JWT-secured web and mobile APIs</li>
-          <li>MongoDB and MySQL data stores with Prisma ORM</li>
-          <li>Production deployment and AWS infrastructure</li>
+          <li>Udaan: production fixes, new modules and WebSocket chat</li>
+          <li>Product Information System with multi-level approval</li>
+          <li>Distributor, Lead &amp; PO, Gate Entry and order-taking apps</li>
+          <li>Database-driven super-admin permission model</li>
         </ul>
         <div class="tags">
-          <span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">React.js</span><span class="tag">MongoDB</span><span class="tag">Prisma</span>
+          <span class="tag">Laravel</span><span class="tag">CodeIgniter</span><span class="tag">Node.js</span><span class="tag">React.js</span><span class="tag">Prisma</span><span class="tag">AWS</span>
         </div>
       </div>
 
       <div class="proj-card reveal delay-3">
         <div class="proj-num">03</div>
         <div class="proj-name">BUHS Entrance Exam Portal</div>
-        <div class="proj-desc">Government Laravel portal serving 10,000+ applicants with OTP registration, reporting and automated exam-centre allocation.</div>
+        <div class="proj-client">Bihar University of Health Sciences</div>
+        <div class="proj-desc">Government portal for 10,000+ applicants with OTP registration, administration and reporting, and automated exam-centre allocation.</div>
         <ul class="proj-feats">
-          <li>OTP registration and SMS API integration</li>
-          <li>Proximity-based exam-centre allocation</li>
-          <li>Admin reporting and high-traffic optimization</li>
-          <li>Laravel, PHP, MySQL, Blade and AJAX</li>
+          <li>OTP registration and SMS integration</li>
+          <li>Capacity- and rule-based exam-centre allocation</li>
+          <li>~70% less manual centre assignment</li>
+          <li>Administration and reporting dashboards</li>
         </ul>
-        <div class="tags" style="margin-bottom:1.5rem;">
-          <span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">REST APIs</span>
+        <div class="tags">
+          <span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">SMS / OTP</span>
         </div>
-        <a href="https://buhsjet.in" target="_blank" class="proj-link">Visit Site <i class="fas fa-arrow-right"></i></a>
+        <div class="proj-links">
+          <a href="https://buhsjet.in" target="_blank" rel="noopener" class="proj-link">Visit Site <i class="fas fa-arrow-right"></i></a>
+        </div>
       </div>
 
       <div class="proj-card reveal delay-4">
         <div class="proj-num">04</div>
-        <div class="proj-name">HR Management System</div>
-        <div class="proj-desc">Full-cycle HRMS covering recruitment, attendance, payroll-ready records, RBAC dashboards and an AI assistant for HR workflows.</div>
+        <div class="proj-name">HRMS</div>
+        <div class="proj-client">Live Demo</div>
+        <div class="proj-desc">Employee records, attendance, recruitment and role-based dashboards, with WebSocket updates and an AI HR assistant.</div>
         <ul class="proj-feats">
-          <li>Recruitment and employee lifecycle management</li>
-          <li>Attendance, leave and role-based dashboards</li>
-          <li>REST APIs with Laravel and React / Vue</li>
-          <li>AI assistant for HR FAQs and workflow queries</li>
+          <li>Employee records and recruitment</li>
+          <li>Attendance and role-based dashboards</li>
+          <li>WebSocket real-time updates</li>
+          <li>AI HR assistant; deployed on Vercel</li>
         </ul>
         <div class="tags">
-          <span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">React.js</span><span class="tag">AI</span>
+          <span class="tag">Laravel</span><span class="tag">React.js</span><span class="tag">WebSockets</span><span class="tag">AI</span><span class="tag">Vercel</span>
         </div>
-        <a href="https://nex-hrm.vercel.app" target="_blank" class="proj-link">View Project <i class="fas fa-arrow-right"></i></a>
-      </div>
-
-      <div class="proj-card reveal delay-4">
-        <div class="proj-num">05</div>
-        <div class="proj-name">AI Customer Support Chatbot</div>
-        <div class="proj-desc">AI-powered customer support chatbot for FAQs, order status and lead capture with a Node.js backend and React.js UI.</div>
-        <ul class="proj-feats">
-          <li>Hugging Face Inference API integration</li>
-          <li>Node.js / Express backend</li>
-          <li>React.js chat interface</li>
-          <li>Rule-based lead scoring and prompt engineering</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">React.js</span><span class="tag">Hugging Face</span>
-        </div>
-        <a href="https://aura-help.vercel.app" target="_blank" class="proj-link">View Project <i class="fas fa-arrow-right"></i></a>
-      </div>
-
-      <div class="proj-card reveal delay-4">
-        <div class="proj-num">06</div>
-        <div class="proj-name">Enterprise & Government Applications</div>
-        <div class="proj-desc">18+ web applications delivered across ERP, CRM, LMS, HRMS and government domains from requirements through production.</div>
-        <ul class="proj-feats">
-          <li>Google Drive-style document platform</li>
-          <li>Nested RBAC, versioning and AES-256 encryption</li>
-          <li>MySQL optimization and production support</li>
-          <li>REST APIs, authentication and third-party integrations</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">RBAC</span><span class="tag">APIs</span>
+        <div class="proj-links">
+          <a href="https://nex-hrm.vercel.app" target="_blank" rel="noopener" class="proj-link">nex-hrm.vercel.app <i class="fas fa-arrow-right"></i></a>
         </div>
       </div>
 
@@ -943,7 +1073,7 @@ footer span{color:var(--c-orange);}
       <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
       <div>
         <div class="edu-degree">Master of Computer Applications (MCA)</div>
-        <div class="edu-uni">Abdul Kalam Technical University (AKTU)</div>
+        <div class="edu-uni">Dr. A.P.J. Abdul Kalam Technical University (AKTU)</div>
         <div class="edu-year">2021 – 2023</div>
       </div>
     </div>
@@ -963,26 +1093,26 @@ footer span{color:var(--c-orange);}
         </a>
         <a href="tel:+919897677434" class="c-item">
           <div class="c-icon"><i class="fas fa-phone"></i></div>
-          <div><div class="c-label">Phone</div><div class="c-val">+91-9897677434</div></div>
+          <div><div class="c-label">Phone</div><div class="c-val">+91 9897 677434</div></div>
         </a>
         <div class="c-item" style="cursor:default;">
           <div class="c-icon"><i class="fas fa-map-marker-alt"></i></div>
-          <div><div class="c-label">Location</div><div class="c-val">Janakpuri, Delhi, India</div></div>
+          <div><div class="c-label">Location</div><div class="c-val">Delhi, India · Hybrid, remote &amp; relocation</div></div>
         </div>
+        <a href="https://kapilsharma3024.github.io/portfolio" target="_blank" rel="noopener" class="c-item">
+          <div class="c-icon"><i class="fas fa-globe"></i></div>
+          <div><div class="c-label">Portfolio</div><div class="c-val">kapilsharma3024.github.io/portfolio</div></div>
+        </a>
         <div class="socials">
-          <a href="https://linkedin.com/in/kapil-sharma-64150a1b3" target="_blank" class="soc-btn"><i class="fab fa-linkedin"></i></a>
-          <a href="https://github.com/Kapilsharma3024" target="_blank" class="soc-btn"><i class="fab fa-github"></i></a>
-          <a href="mailto:kapil302424@gmail.com?subject=Job%20Opportunity&body=Hello%20Kapil," class="soc-btn"><i class="fas fa-envelope"></i></a>
+          <a href="https://linkedin.com/in/kapil-sharma-64150a1b3" target="_blank" rel="noopener" class="soc-btn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/Kapilsharma3024" target="_blank" rel="noopener" class="soc-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:kapil302424@gmail.com?subject=Job%20Opportunity&body=Hello%20Kapil," class="soc-btn" aria-label="Email"><i class="fas fa-envelope"></i></a>
         </div>
       </div>
       <div class="contact-cta reveal delay-2">
-        <div class="cta-big">Available for Senior Full Stack & Laravel Roles</div>
-        <p class="cta-p">Open to opportunities focused on Laravel, Node.js, React.js, AWS, SaaS, backend engineering, and full-stack development.</p>
-
-       
-       <a href="mailto:kapil302424@gmail.com?subject=Job%20Opportunity&body=Hello%20Kapil,"
-          class="btn btn-primary"
-          style="display:inline-flex;">
+        <div class="cta-big">Open to Node.js Backend &amp; Full Stack Roles</div>
+        <p class="cta-p">Strongest match for Node.js backend roles, with PHP / Laravel already running in production. Open to hybrid, remote and relocation opportunities.</p>
+        <a href="mailto:kapil302424@gmail.com?subject=Job%20Opportunity&body=Hello%20Kapil," class="btn btn-primary" style="display:inline-flex;">
           <i class="fas fa-paper-plane"></i> Send a Message
         </a>
       </div>
@@ -991,17 +1121,16 @@ footer span{color:var(--c-orange);}
 </section>
 
 <footer>
-  <p>© 2026 <span>Kapil Sharma</span> · Senior Full Stack Developer | Laravel · Node.js · React.js · AWS · Delhi, India</p>
+  <p>© 2026 <span>Kapil Dev Sharma</span> · Full Stack Engineer | Node.js · PHP / Laravel · React · AWS · Delhi, India</p>
 </footer>
 
 <script>
 // ─── LOADER ───
 window.addEventListener('load', () => {
-  const lf = document.getElementById('lf');
-  lf.style.width = '100%';
+  document.getElementById('lf').style.width = '100%';
   setTimeout(() => {
     document.getElementById('loader').classList.add('hide');
-    initThree();
+    if (window.THREE) initThree();
   }, 1600);
 });
 
@@ -1016,7 +1145,6 @@ function initThree() {
   const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
   camera.position.z = 30;
 
-  // Floating geometric shapes
   const shapes = [];
   const geos = [
     new THREE.IcosahedronGeometry(1, 0),
@@ -1024,22 +1152,19 @@ function initThree() {
     new THREE.TetrahedronGeometry(1, 0),
     new THREE.BoxGeometry(1.4, 1.4, 1.4),
   ];
-  const matWire = new THREE.MeshBasicMaterial({ color: 0xff6b2b, wireframe: true, transparent: true, opacity: 0.18 });
-  const matWire2 = new THREE.MeshBasicMaterial({ color: 0x00e5c0, wireframe: true, transparent: true, opacity: 0.14 });
-  const matWire3 = new THREE.MeshBasicMaterial({ color: 0x3d7fff, wireframe: true, transparent: true, opacity: 0.12 });
-  const mats = [matWire, matWire2, matWire3];
+  const mats = [
+    new THREE.MeshBasicMaterial({ color: 0xff6b2b, wireframe: true, transparent: true, opacity: 0.18 }),
+    new THREE.MeshBasicMaterial({ color: 0x00e5c0, wireframe: true, transparent: true, opacity: 0.14 }),
+    new THREE.MeshBasicMaterial({ color: 0x3d7fff, wireframe: true, transparent: true, opacity: 0.12 }),
+  ];
 
   for (let i = 0; i < 22; i++) {
-    const geo = geos[Math.floor(Math.random() * geos.length)];
-    const mat = mats[Math.floor(Math.random() * mats.length)];
-    const mesh = new THREE.Mesh(geo, mat.clone());
-    const scale = .4 + Math.random() * 2.2;
-    mesh.scale.setScalar(scale);
-    mesh.position.set(
-      (Math.random() - .5) * 80,
-      (Math.random() - .5) * 60,
-      (Math.random() - .5) * 30
+    const mesh = new THREE.Mesh(
+      geos[Math.floor(Math.random() * geos.length)],
+      mats[Math.floor(Math.random() * mats.length)].clone()
     );
+    mesh.scale.setScalar(.4 + Math.random() * 2.2);
+    mesh.position.set((Math.random() - .5) * 80, (Math.random() - .5) * 60, (Math.random() - .5) * 30);
     mesh.rotation.set(Math.random() * Math.PI, Math.random() * Math.PI, Math.random() * Math.PI);
     mesh.userData = {
       rotX: (Math.random() - .5) * .008,
@@ -1051,29 +1176,24 @@ function initThree() {
     shapes.push(mesh);
   }
 
-  // Particle field
   const pGeo = new THREE.BufferGeometry();
   const pCount = 600;
   const pos = new Float32Array(pCount * 3);
   for (let i = 0; i < pCount * 3; i++) pos[i] = (Math.random() - .5) * 150;
   pGeo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-  const pMat = new THREE.PointsMaterial({ color: 0xff6b2b, size: .12, transparent: true, opacity: .35 });
-  const particles = new THREE.Points(pGeo, pMat);
+  const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: 0xff6b2b, size: .12, transparent: true, opacity: .35 }));
   scene.add(particles);
 
-  // Grid plane
   const gridHelper = new THREE.GridHelper(100, 30, 0x111827, 0x111827);
   gridHelper.position.y = -20;
   scene.add(gridHelper);
 
-  // Mouse influence
   let mx = 0, my = 0;
   document.addEventListener('mousemove', e => {
     mx = (e.clientX / window.innerWidth - .5) * 2;
     my = (e.clientY / window.innerHeight - .5) * 2;
   });
 
-  // Resize
   window.addEventListener('resize', () => {
     camera.aspect = window.innerWidth / window.innerHeight;
     camera.updateProjectionMatrix();
@@ -1081,7 +1201,7 @@ function initThree() {
   });
 
   let t = 0;
-  function animate() {
+  (function animate() {
     requestAnimationFrame(animate);
     t += .01;
     shapes.forEach(m => {
@@ -1095,8 +1215,7 @@ function initThree() {
     camera.position.y += (-my * 2 - camera.position.y) * .03;
     camera.lookAt(scene.position);
     renderer.render(scene, camera);
-  }
-  animate();
+  })();
 }
 
 // ─── 3D CARD TILT ───
@@ -1105,9 +1224,8 @@ const c3d = document.getElementById('c3d');
 if (c3w && c3d) {
   c3w.addEventListener('mousemove', e => {
     const r = c3w.getBoundingClientRect();
-    const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
-    const dx = (e.clientX - cx) / (r.width / 2);
-    const dy = (e.clientY - cy) / (r.height / 2);
+    const dx = (e.clientX - (r.left + r.width / 2)) / (r.width / 2);
+    const dy = (e.clientY - (r.top + r.height / 2)) / (r.height / 2);
     c3d.style.transform = `rotateY(${dx * 18}deg) rotateX(${-dy * 14}deg) scale3d(1.03,1.03,1.03)`;
   });
   c3w.addEventListener('mouseleave', () => {
@@ -1116,63 +1234,35 @@ if (c3w && c3d) {
 }
 
 // ─── CURSOR ───
-// ─── CURSOR ───
 const cdot = document.getElementById('cdot');
 const cring = document.getElementById('cring');
+let mouseX = 0, mouseY = 0, ringX = 0, ringY = 0;
 
-let mouseX = 0;
-let mouseY = 0;
-
-let ringX = 0;
-let ringY = 0;
-
-document.addEventListener('mousemove', (e) => {
+document.addEventListener('mousemove', e => {
   mouseX = e.clientX;
   mouseY = e.clientY;
-
   cdot.style.left = mouseX + 'px';
   cdot.style.top = mouseY + 'px';
 });
 
-function animateCursor() {
+(function animateCursor() {
   ringX += (mouseX - ringX) * 0.35;
   ringY += (mouseY - ringY) * 0.35;
-
   cring.style.left = ringX + 'px';
   cring.style.top = ringY + 'px';
-
   requestAnimationFrame(animateCursor);
-}
-
-animateCursor();
+})();
 
 document.querySelectorAll('a, button, .btn').forEach(el => {
   el.addEventListener('mouseenter', () => {
     cring.style.transform = 'translate(-50%,-50%) scale(1.8)';
     cring.style.borderColor = 'rgba(255,107,43,.7)';
   });
-
   el.addEventListener('mouseleave', () => {
     cring.style.transform = 'translate(-50%,-50%) scale(1)';
     cring.style.borderColor = 'rgba(255,107,43,.5)';
   });
 });
-
-
-// const cdot = document.getElementById('cdot'), cring = document.getElementById('cring');
-// let cx2 = 0, cy2 = 0;
-// document.addEventListener('mousemove', e => {
-//   cdot.style.left = e.clientX + 'px'; cdot.style.top = e.clientY + 'px';
-//   cx2 += (e.clientX - cx2) * .12; cy2 += (e.clientY - cy2) * .12;
-//   cring.style.left = cx2 + 'px'; cring.style.top = cy2 + 'px';
-// });
-// setInterval(() => {
-//   cring.style.left = cx2 + 'px'; cring.style.top = cy2 + 'px';
-// }, 16);
-// document.querySelectorAll('a,button,.btn').forEach(el => {
-//   el.addEventListener('mouseenter', () => { cring.style.transform = 'translate(-50%,-50%) scale(1.8)'; cring.style.borderColor = 'rgba(255,107,43,.7)'; });
-//   el.addEventListener('mouseleave', () => { cring.style.transform = 'translate(-50%,-50%) scale(1)'; cring.style.borderColor = 'rgba(255,107,43,.5)'; });
-// });
 
 // ─── NAV SCROLL ───
 window.addEventListener('scroll', () => {
@@ -1194,7 +1284,7 @@ function closeMobile() { document.getElementById('mobileMenu').classList.remove(
 const obs = new IntersectionObserver(entries => {
   entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('up'); });
 }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-document.querySelectorAll('.reveal,.reveal-left').forEach(el => obs.observe(el));
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
 
 // ─── SMOOTH SCROLL ───
 document.querySelectorAll('a[href^="#"]').forEach(a => {
@@ -1213,7 +1303,6 @@ for (let i = 0; i < 14; i++) {
     width:${size}px;height:${size}px;
     left:${Math.random() * 100}%;
     background:${Math.random() > .5 ? '#ff6b2b' : '#00e5c0'};
-    opacity:${.1 + Math.random() * .4};
     animation-duration:${8 + Math.random() * 16}s;
     animation-delay:${Math.random() * 12}s;
   `;
